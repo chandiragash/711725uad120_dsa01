@@ -1,10 +1,10 @@
 def contains_duplicate(nums):
     seen = set()
 
-    for x in nums:
-        if x in seen:
+    for num in nums:
+        if num in seen:
             return True
-        seen.add(x)
+        seen.add(num)
 
     return False
 
